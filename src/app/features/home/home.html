@@ -1,0 +1,146 @@
+<div id="carouselExampleAutoplaying" class="carousel slide " data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <!-- Item 1 -->
+    <div class="carousel-item active item1">
+      <div class="d-flex main p-2 p-md-5">
+        <div class="mt-5 col-12 col-md-8 part-one">
+          <span class="fs-5 mySpan">Best management System</span>
+          <h1 class="my-3 fs-1">
+            The best online<br> management system
+          </h1>
+          <p class="my-3 fs-5">
+            Sea ipsum kasd eirmod kasd magna, est sea et diam ipsum est amet sed sit...
+          </p>
+          <div>
+            <button class="btn btn-color my-3 p-3" (click)="navigateToAdd()">Add student</button>
+            <button class="btn ms-4 btn2-color my-3 p-3" (click)="viewAllStudents()">View students</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="carousel-item item2">
+      <div class="d-flex main p-2 p-md-5">
+        <div class="mt-5 col-12 col-md-8 part-one">
+          <span class="fs-5 mySpan">Best management System</span>
+          <h1 class="my-3 fs-1">
+            The best online<br> management system
+          </h1>
+          <p class="my-3 fs-5">
+            Sea ipsum kasd eirmod kasd magna, est sea et diam ipsum est amet sed sit...
+          </p>
+
+          <div>
+            <button class="btn btn-color my-3 p-3" (click)="navigateToAdd()">Add student</button>
+            <button class="btn ms-4 btn2-color my-3 p-3" (click)="viewAllStudents()">View students</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button"
+    data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button"
+    data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+
+</div>
+
+<div class="container container-divs mt-5">
+
+  <div class="row g-4 justify-content-center">
+
+    <!-- Add Student -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="border-3 color-sec2 p-4 text-center child h-100">
+        <div class="mb-3">
+          <i class="fa-solid fa-user-graduate fs-1"></i>
+        </div>
+        <h5>Add a student</h5>
+        <p>
+          Allows users to enter and store <br>
+          new student information and helps <br>
+          organize data efficiently
+        </p>
+      </div>
+    </div>
+
+    <!-- View Students -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="border-3 color-sec2 p-4 text-center child h-100">
+        <div class="mb-3">
+          <i class="fa-solid fa-user-group fs-1"></i>
+        </div>
+        <h5>View students</h5>
+        <p>
+          Displays all students in one place <br>
+          and makes it easy to manage and <br>
+          access their information quickly
+        </p>
+      </div>
+    </div>
+
+    <!-- Edit -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="border-3 color-sec2 p-4 text-center child h-100">
+        <div class="mb-3">
+          <i class="fa-solid fa-pen-to-square fs-1"></i>
+        </div>
+        <h5>Edit data</h5>
+        <p>
+          Allows users to update student <br>
+          information and keep records <br>
+          accurate and up to date
+        </p>
+      </div>
+    </div>
+
+    <!-- Delete -->
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="border-3 color-sec2 p-4 text-center child h-100">
+        <div class="mb-3">
+          <i class="fa-solid fa-trash fs-1"></i>
+        </div>
+        <h5>Delete data</h5>
+        <p>
+          Enables users to remove student <br>
+          records safely and keep the <br>
+          system clean and organized
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<div class="row container-fluid mt-5 p-5">
+<div class="col-md-6">
+  <img src="images/about.jpg" alt="about" srcset="" class="img-fluid">
+</div>
+<div class="col-md-6">
+  <span class="aboutUs ">About us</span>
+  <h2 class="d-block mt-1  welcomed mt-4">Welcome to eLEARNING</h2>
+  <p class="mt-4 aboutP fs-5"><span class="fw-bold">A Student Management System (SMS)</span> is a comprehensive digital platform that centralizes the administration of student data, tracking everything from enrollment, attendance, and academic grades to fee payments and scheduling</p>
+
+<p class="mt-4 aboutP fs-5">we can add delete view and edit all data of students</p>
+
+<div class="mt-4">
+  <p class="m-0 fs-3 text-c fw-bold">Do you want to begin ? </p>
+  <button class="btn btn-color my-3 p-3" (click)="navigateToAdd()">Add your students</button>
+
+</div>
+</div>
+</div>
+

@@ -1,0 +1,52 @@
+<div class="our-images">
+  <p class="fp">{{ (student$ | async)?.fName }}'s Details</p>
+</div>
+
+<h2 class="text-center fs-1 mt-4">The form</h2>
+
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+
+  @let student = (student$ | async);
+
+  @if (student) {
+
+    <div class="card shadow-lg p-4 text-center" style="max-width: 500px; width: 100%;">
+
+      <h2 class="mb-3 text-primary fw-bold">
+        {{ student.fName }} {{ student.lName }}
+      </h2>
+
+      <hr>
+
+      <div class="text-start">
+        <p><strong>ID:</strong> {{ student.id }}</p>
+        <p><strong>Age:</strong> {{ student.age }}</p>
+        <p><strong>Gender:</strong> {{ student.gender }}</p>
+        <p><strong>GPA:</strong> {{ student.gpa }}</p>
+        <p><strong>Email:</strong> {{ student.email }}</p>
+        <p><strong>Phone:</strong> {{ student.phone }}</p>
+        <p><strong>Department:</strong> {{ student.department }}</p>
+        <p><strong>Level:</strong> {{ student.level }}</p>
+        <p><strong>City:</strong> {{ student.city }}</p>
+        <p><strong>Country:</strong> {{ student.country }}</p>
+        <p><strong>Register date:</strong> {{ student.date }}</p>
+
+        <p>
+          <strong>Status:</strong>
+          <span [class]="student.isActive ? 'text-success fw-bold' : 'text-danger fw-bold'">
+            {{ student.isActive ? 'Active' : 'Inactive' }}
+          </span>
+        </p>
+      </div>
+
+    </div>
+
+  } @else {
+
+    <div class="alert alert-danger text-center">
+      Student not found!
+    </div>
+
+  }
+
+</div>

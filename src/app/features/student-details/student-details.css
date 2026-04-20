@@ -1,0 +1,29 @@
+.our-images{
+  background-image: url(../../../../public/images/image.png);
+  height:50vh;
+
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.our-images::after{
+  z-index: -1;
+  content: "";
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.555);
+  position: absolute;
+}
+.fp{
+  color: white;
+      font-weight: bold;
+    font-size: 30px;
+}
+.bg-color{
+ 
+ text-align: center;
+ ;
+}

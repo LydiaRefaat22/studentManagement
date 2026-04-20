@@ -1,0 +1,50 @@
+
+.our-images{
+  background-image: url(../../../../public/images/image.png);
+  height:50vh;
+
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.our-images::after{
+  z-index: -1;
+  content: "";
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.555);
+  position: absolute;
+}
+ table {
+  /* border-collapse: separate;
+  border-spacing: 10px 10px; */
+  border-radius: 100px;
+}
+table .thead {
+  background-color: #06bbcccb;
+  color: white;
+  padding: 10px;
+
+}
+table .thead td{
+padding: 10px;
+text-align: center;
+
+}
+table .trow td{
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 400;
+}
+.btn-bg1{
+  background-color: #06BBCC;
+  color: white;
+}
+.btn-bg{
+  background-color: rgba(203, 40, 40, 0.833);
+  color: white;
+}

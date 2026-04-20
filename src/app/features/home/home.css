@@ -1,0 +1,111 @@
+.item2,.item1{
+
+  background-position: center;
+  background-size: cover;
+  color: white;
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+}
+.item2{
+  background-image: url(../../../../public/images/image.png);
+
+}
+.item1{
+    background-image: url(../../../../public/images/carousel-2.jpg);
+}
+.part-one{
+  display: flex;
+  flex-direction: column;
+
+}
+.mySpan{
+  color: #06BBCC;
+  text-transform: uppercase;
+}
+.item2{
+  position: relative;
+
+}
+.item2::after,.item1::after{
+  content: "";
+  position: absolute;
+
+  inset: 0;
+  background: rgb(24 29 56 / 70%);
+  z-index: -1;
+}
+.part-one{
+display: flex;
+flex-direction: column;
+
+
+padding: 30px;
+}
+span{
+    font-family: "Handlee", cursive;
+      font-weight: bold;
+      text-align: start;
+}
+h1{
+      font-family: "Handlee", cursive;
+      font-weight: 700;
+
+}
+.btn-color{
+  background-color: #06BBCC;
+  color: white;
+}
+.btn2-color{
+  background-color: white;
+}
+.btn2-color:hover{
+  color: black;
+}
+.myImage{
+  display: flex;
+  justify-content: center;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  left: auto;
+    /* نلغي الشمال */
+}
+
+.carousel-control-prev {
+  right: 60px;
+    /* نخليه قبل التاني */
+}
+
+
+.carousel-control-next {
+  right: 10px;     /* أقصى اليمين */
+}
+.fa-solid{
+  color: #06BBCC;
+
+}
+.container-divs .child:hover {
+background-color: #06BBCC;
+color: white !important;
+transform: translate(0,-20px);
+}
+.container-divs .child:hover i{
+  color: white;
+}
+.color-sec2{
+  background-color: #F0FBFC;
+}
+.aboutUs{
+  color: #06BBCC;
+  text-transform: uppercase;
+  font-family: Nunito, sans-serif;
+}
+.welcomed{
+      font-weight: 700;
+      font-size: 30px;
+}
+.aboutP,.text-c{
+  color:rgb(82, 86, 91)
+}
+

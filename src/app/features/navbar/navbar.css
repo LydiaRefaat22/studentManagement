@@ -1,0 +1,23 @@
+.fa-book{
+  color: #06BBCC;
+  text-decoration: none;
+}
+span{
+  color: #06BBCC;
+}
+.logoName{
+  font-weight: bold;
+      font-family: "Nunito", sans-serif;
+      font-size: 60px;
+}
+.nav-item a{
+  text-transform: uppercase;
+
+}
+.navbar-nav{
+  --bs-navbar-hover-color:#06BBCC;
+}
+.navbar{
+      --bs-nav-link-color:black;
+      --bs-navbar-active-color:#06BBCC
+}
